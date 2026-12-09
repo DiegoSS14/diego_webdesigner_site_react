@@ -1,0 +1,61 @@
+{
+  "skills": {
+    "framer-motion-gestures": {
+      "commit": "837d7268fc4a3cf5b1f8904616ec97c7485e3eda",
+      "computedHash": "79b45a1cb9ba5acb7a55e96f860e066f434f31d7eaaca5bb732671681c779acb",
+      "skillPath": "skills/framer-motion-gestures/SKILL.md",
+      "source": "C-Jeril/framer-motion-skills",
+      "sourceType": "github"
+    },
+    "framer-motion-layout": {
+      "commit": "837d7268fc4a3cf5b1f8904616ec97c7485e3eda",
+      "computedHash": "6a81d3b8cda4f35d5ba49523a92760beb5bc825babd5e399d963231059bfee20",
+      "skillPath": "skills/framer-motion-layout/SKILL.md",
+      "source": "C-Jeril/framer-motion-skills",
+      "sourceType": "github"
+    },
+    "framer-motion-react": {
+      "commit": "837d7268fc4a3cf5b1f8904616ec97c7485e3eda",
+      "computedHash": "01d9c4f6d39f1a0081688ed5488a2ff4288db47d6f84294f29f7da794e2b9eb5",
+      "skillPath": "skills/framer-motion-react/SKILL.md",
+      "source": "C-Jeril/framer-motion-skills",
+      "sourceType": "github"
+    },
+    "framer-motion-scroll": {
+      "commit": "837d7268fc4a3cf5b1f8904616ec97c7485e3eda",
+      "computedHash": "7f4165bd52849819ac35af3c455197a9eb3335ce9b47f4083c7b42c44e331d80",
+      "skillPath": "skills/framer-motion-scroll/SKILL.md",
+      "source": "C-Jeril/framer-motion-skills",
+      "sourceType": "github"
+    },
+    "framer-motion-variants": {
+      "commit": "837d7268fc4a3cf5b1f8904616ec97c7485e3eda",
+      "computedHash": "bdeef458abfd22b8b765765829f4e86ebac8925b76ff5477d75985f2261fd1c8",
+      "skillPath": "skills/framer-motion-variants/SKILL.md",
+      "source": "C-Jeril/framer-motion-skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "4f1a475e47fb7cc0cf237586d973cc3d14b2a9c2",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "plugins/frontend-design/skills/frontend-design/SKILL.md",
+      "source": "anthropics/claude-plugins-official",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    },
+    "supabase-postgres-best-practices": {
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

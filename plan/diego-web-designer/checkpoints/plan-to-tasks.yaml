@@ -1,0 +1,172 @@
+# Plan-to-Tasks Traceability Checkpoint
+metadata:
+  generated: "2026-12-09"
+  source_plan: "plan/diego-web-designer/plan.md"
+  target_tasks: "plan/diego-web-designer/plan.md (seção Plano de tarefas)"
+
+summary:
+  total_plan_items: 11
+  covered_plan_items: 11
+  missing_plan_items: 0
+  coverage_percentage: 100.0
+  total_tasks_generated: 25
+  orphan_tasks: 0
+
+phases:
+  - phase_id: "Phase-1"
+    phase_name: "Setup"
+    items:
+      - item_id: "1.1"
+        description: "Inicializar a aplicação Next.js com TypeScript."
+        tasks:
+          - task_id: "T001"
+            description: "Inicializar Next.js, TypeScript, App Router e scripts de projeto."
+  - phase_id: "Phase-2"
+    phase_name: "Fundamentos compartilhados"
+    items:
+      - item_id: "2.1"
+        description: "Definir estrutura de página, tokens e acessibilidade base."
+        tasks:
+          - task_id: "T002"
+            description: "Criar layout raiz e estilos globais."
+      - item_id: "2.2"
+        description: "Centralizar conteúdo aprovado e utilitários de contato."
+        tasks:
+          - task_id: "T003"
+            description: "Criar tipos e dados de conteúdo estático."
+          - task_id: "T004"
+            description: "Criar utilitário para configurações e links de contato."
+  - phase_id: "Phase-3"
+    phase_name: "US1 — Identidade, navegação e primeira dobra"
+    items:
+      - item_id: "3.1"
+        description: "Construir navegação e hero."
+        tasks:
+          - task_id: "T005"
+            description: "Implementar navegação e CTA do cabeçalho."
+          - task_id: "T006"
+            description: "Implementar hero e H1."
+      - item_id: "3.2"
+        description: "Implementar links WhatsApp e âncoras do cabeçalho/hero."
+        tasks:
+          - task_id: "T007"
+            description: "Conectar os CTAs e âncoras sem links fictícios."
+  - phase_id: "Phase-4"
+    phase_name: "US2 — Oferta, serviços e projetos"
+    items:
+      - item_id: "4.1"
+        description: "Apresentar proposta de valor, pilares e tipos de serviço."
+        tasks:
+          - task_id: "T008"
+            description: "Implementar pilares e serviços."
+      - item_id: "4.2"
+        description: "Exibir os três exemplos de portfólio em estado demonstrativo."
+        tasks:
+          - task_id: "T009"
+            description: "Implementar cards dos exemplos demonstrativos."
+          - task_id: "T010"
+            description: "Controlar aprovação de imagens e URLs."
+          - task_id: "T011"
+            description: "Ligar CTA de projeto semelhante ao WhatsApp."
+  - phase_id: "Phase-5"
+    phase_name: "US3 — Processo e FAQ"
+    items:
+      - item_id: "5.1"
+        description: "Explicar as etapas e responder às objeções frequentes."
+        tasks:
+          - task_id: "T012"
+            description: "Implementar as etapas do processo."
+          - task_id: "T013"
+            description: "Implementar FAQ acessível."
+          - task_id: "T014"
+            description: "Revisar respostas sem condições não confirmadas."
+  - phase_id: "Phase-6"
+    phase_name: "US4 — Fechamento e captação de contato"
+    items:
+      - item_id: "6.1"
+        description: "Implementar CTA final e rodapé com informações confirmadas."
+        tasks:
+          - task_id: "T015"
+            description: "Implementar CTA de fechamento."
+          - task_id: "T016"
+            description: "Implementar rodapé sem dados não confirmados."
+      - item_id: "6.2"
+        description: "Implementar formulário externo com validação e estados confiáveis."
+        tasks:
+          - task_id: "T017"
+            description: "Criar campos, aviso e validação local."
+          - task_id: "T018"
+            description: "Implementar estados e envio real ao endpoint."
+          - task_id: "T019"
+            description: "Documentar configurações sem expor segredos."
+  - phase_id: "Phase-7"
+    phase_name: "Finalização e validação transversal"
+    items:
+      - item_id: "7.1"
+        description: "Completar SEO, imagens, instrumentação opcional e revisão."
+        tasks:
+          - task_id: "T020"
+            description: "Montar página e âncoras."
+          - task_id: "T021"
+            description: "Configurar metadados e conferir semântica."
+          - task_id: "T022"
+            description: "Preparar imagens aprovadas."
+          - task_id: "T023"
+            description: "Preparar analytics/GTM opcional."
+          - task_id: "T024"
+            description: "Revisar experiência responsiva e acessível."
+          - task_id: "T025"
+            description: "Executar lint, build e validação das jornadas."
+
+missing_plan_items: []
+orphan_tasks: []
+upstream_trace:
+  - plan_item: "1.1"
+    source_requirements: ["REQ-018"]
+    tasks: ["T001"]
+    full_trace: "REQ-018 → Phase-1.1 → T001"
+  - plan_item: "2.1"
+    source_requirements: ["REQ-002", "REQ-013", "REQ-018", "REQ-019", "REQ-020"]
+    tasks: ["T002"]
+    full_trace: "REQ-002,REQ-013,REQ-018,REQ-019,REQ-020 → Phase-2.1 → T002"
+  - plan_item: "2.2"
+    source_requirements: ["REQ-005", "REQ-006", "REQ-009", "REQ-016", "REQ-017"]
+    tasks: ["T003", "T004"]
+    full_trace: "REQ-005,REQ-006,REQ-009,REQ-016,REQ-017 → Phase-2.2 → T003,T004"
+  - plan_item: "3.1"
+    source_requirements: ["REQ-001", "REQ-002", "REQ-013", "REQ-017", "REQ-019", "REQ-020"]
+    tasks: ["T005", "T006"]
+    full_trace: "REQ-001,REQ-002,REQ-013,REQ-017,REQ-019,REQ-020 → Phase-3.1 → T005,T006"
+  - plan_item: "3.2"
+    source_requirements: ["REQ-001", "REQ-002", "REQ-009"]
+    tasks: ["T007"]
+    full_trace: "REQ-001,REQ-002,REQ-009 → Phase-3.2 → T007"
+  - plan_item: "4.1"
+    source_requirements: ["REQ-003", "REQ-004", "REQ-017", "REQ-019"]
+    tasks: ["T008"]
+    full_trace: "REQ-003,REQ-004,REQ-017,REQ-019 → Phase-4.1 → T008"
+  - plan_item: "4.2"
+    source_requirements: ["REQ-005", "REQ-006", "REQ-009", "REQ-017", "REQ-019"]
+    tasks: ["T009", "T010", "T011"]
+    full_trace: "REQ-005,REQ-006,REQ-009,REQ-017,REQ-019 → Phase-4.2 → T009,T010,T011"
+  - plan_item: "5.1"
+    source_requirements: ["REQ-007", "REQ-008", "REQ-017", "REQ-019", "REQ-020"]
+    tasks: ["T012", "T013", "T014"]
+    full_trace: "REQ-007,REQ-008,REQ-017,REQ-019,REQ-020 → Phase-5.1 → T012,T013,T014"
+  - plan_item: "6.1"
+    source_requirements: ["REQ-009", "REQ-016", "REQ-017", "REQ-019"]
+    tasks: ["T015", "T016"]
+    full_trace: "REQ-009,REQ-016,REQ-017,REQ-019 → Phase-6.1 → T015,T016"
+  - plan_item: "6.2"
+    source_requirements: ["REQ-010", "REQ-011", "REQ-012", "REQ-018", "REQ-020"]
+    tasks: ["T017", "T018", "T019"]
+    full_trace: "REQ-010,REQ-011,REQ-012,REQ-018,REQ-020 → Phase-6.2 → T017,T018,T019"
+  - plan_item: "7.1"
+    source_requirements: ["REQ-002", "REQ-006", "REQ-013", "REQ-014", "REQ-015", "REQ-017", "REQ-018", "REQ-019", "REQ-020"]
+    tasks: ["T020", "T021", "T022", "T023", "T024", "T025"]
+    full_trace: "REQ-002,REQ-006,REQ-013,REQ-014,REQ-015,REQ-017,REQ-018,REQ-019,REQ-020 → Phase-7.1 → T020,T021,T022,T023,T024,T025"
+
+validation:
+  passed: true
+  errors: []
+  warnings: []

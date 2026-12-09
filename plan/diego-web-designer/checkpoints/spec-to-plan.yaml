@@ -1,0 +1,264 @@
+# Spec-to-Plan Traceability Checkpoint
+metadata:
+  generated: "2026-12-09"
+  source_spec: "docs/prd/diego-web-designer.md"
+  target_plan: "plan/diego-web-designer/plan.md"
+
+summary:
+  total_requirements: 20
+  covered_requirements: 20
+  missing_requirements: 0
+  coverage_percentage: 100.0
+
+requirements:
+  - req_id: "REQ-001"
+    req_description: "Identidade, oferta e ação principal compreensíveis na primeira dobra."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-3"
+      phase_name: "US1 — Identidade, navegação e primeira dobra"
+      items:
+        - item_id: "3.1"
+          description: "Construir navegação e hero."
+        - item_id: "3.2"
+          description: "Implementar links WhatsApp e âncoras do cabeçalho/hero."
+  - req_id: "REQ-002"
+    req_description: "Seis seções, navegação por âncoras e uso responsivo sem overflow horizontal."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-7"
+      phase_name: "Fundamentos, US1 e validação transversal"
+      items:
+        - item_id: "2.1"
+          description: "Definir estrutura de página, tokens e acessibilidade base."
+        - item_id: "3.1"
+          description: "Construir navegação e hero."
+        - item_id: "3.2"
+          description: "Implementar links WhatsApp e âncoras."
+        - item_id: "7.1"
+          description: "Completar SEO, imagens, instrumentação opcional e revisão."
+  - req_id: "REQ-003"
+    req_description: "Explicar Landing Page e Site Institucional para seus objetivos."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-4"
+      phase_name: "US2 — Oferta, serviços e projetos"
+      items:
+        - item_id: "4.1"
+          description: "Apresentar proposta de valor, pilares e tipos de serviço."
+  - req_id: "REQ-004"
+    req_description: "Apresentar os três pilares de valor sem garantir resultados."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-4"
+      phase_name: "US2 — Oferta, serviços e projetos"
+      items:
+        - item_id: "4.1"
+          description: "Apresentar proposta de valor, pilares e tipos de serviço."
+  - req_id: "REQ-005"
+    req_description: "Exibir os três exemplos como demonstrativos até confirmação/autorização."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-4"
+      phase_name: "Fundamentos e US2"
+      items:
+        - item_id: "2.2"
+          description: "Centralizar conteúdo aprovado e utilitários de contato."
+        - item_id: "4.2"
+          description: "Exibir os três exemplos de portfólio em estado demonstrativo."
+  - req_id: "REQ-006"
+    req_description: "Não usar imagens, cases ou URLs fictícios/não autorizados."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-4, Phase-7"
+      phase_name: "Fundamentos, US2 e validação transversal"
+      items:
+        - item_id: "2.2"
+          description: "Centralizar conteúdo aprovado e utilitários de contato."
+        - item_id: "4.2"
+          description: "Exibir os três exemplos de portfólio em estado demonstrativo."
+        - item_id: "7.1"
+          description: "Completar SEO, imagens, instrumentação opcional e revisão."
+  - req_id: "REQ-007"
+    req_description: "Explicar as três etapas e a dependência de aprovação antes da publicação."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-5"
+      phase_name: "US3 — Processo e FAQ"
+      items:
+        - item_id: "5.1"
+          description: "Explicar as etapas e responder às objeções frequentes."
+  - req_id: "REQ-008"
+    req_description: "FAQ compacto sem condições inventadas e acessível se expansível."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-5"
+      phase_name: "US3 — Processo e FAQ"
+      items:
+        - item_id: "5.1"
+          description: "Explicar as etapas e responder às objeções frequentes."
+  - req_id: "REQ-009"
+    req_description: "CTAs WhatsApp contextuais usando apenas o número confirmado."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-4, Phase-6"
+      phase_name: "Fundamentos, US1, US2 e US4"
+      items:
+        - item_id: "2.2"
+          description: "Centralizar conteúdo aprovado e utilitários de contato."
+        - item_id: "3.2"
+          description: "Implementar links WhatsApp e âncoras."
+        - item_id: "4.2"
+          description: "Exibir exemplos e CTA contextual."
+        - item_id: "6.1"
+          description: "Implementar CTA final e rodapé."
+  - req_id: "REQ-010"
+    req_description: "Formulário com campos previstos, validação e tipo de projeto controlado."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-6"
+      phase_name: "US4 — Fechamento e captação de contato"
+      items:
+        - item_id: "6.2"
+          description: "Implementar formulário externo com validação e estados confiáveis."
+  - req_id: "REQ-011"
+    req_description: "Informar finalidade de uso antes do envio e minimizar dados."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-6"
+      phase_name: "US4 — Fechamento e captação de contato"
+      items:
+        - item_id: "6.2"
+          description: "Implementar formulário externo com validação e estados confiáveis."
+  - req_id: "REQ-012"
+    req_description: "Estados reais de envio/sucesso/erro sem falso sucesso, duplicidade ou perda desnecessária de dados."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-6"
+      phase_name: "US4 — Fechamento e captação de contato"
+      items:
+        - item_id: "6.2"
+          description: "Implementar formulário externo com validação e estados confiáveis."
+  - req_id: "REQ-013"
+    req_description: "HTML semântico, único H1 e metadados de busca definidos no PRD."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-7"
+      phase_name: "Fundamentos, US1 e validação transversal"
+      items:
+        - item_id: "2.1"
+          description: "Definir estrutura de página, tokens e acessibilidade base."
+        - item_id: "3.1"
+          description: "Construir navegação e hero."
+        - item_id: "7.1"
+          description: "Completar SEO, imagens, instrumentação opcional e revisão."
+  - req_id: "REQ-014"
+    req_description: "Imagens WebP otimizadas, lazy loading abaixo da dobra e poucas dependências."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-7"
+      phase_name: "Finalização e validação transversal"
+      items:
+        - item_id: "7.1"
+          description: "Completar SEO, imagens, instrumentação opcional e revisão."
+  - req_id: "REQ-015"
+    req_description: "Pontos de medição opcionais sem exigir conta/tag de analytics."
+    priority: "P2"
+    plan_mapping:
+      phase: "Phase-7"
+      phase_name: "Finalização e validação transversal"
+      items:
+        - item_id: "7.1"
+          description: "Completar SEO, imagens, instrumentação opcional e revisão."
+  - req_id: "REQ-016"
+    req_description: "Rodapé publica somente redes sociais/localização confirmadas."
+    priority: "P2"
+    plan_mapping:
+      phase: "Phase-2, Phase-6"
+      phase_name: "Fundamentos e US4"
+      items:
+        - item_id: "2.2"
+          description: "Centralizar conteúdo aprovado e utilitários de contato."
+        - item_id: "6.1"
+          description: "Implementar CTA final e rodapé."
+  - req_id: "REQ-017"
+    req_description: "Não inventar resultados, preço, prazo, suporte ou outras condições comerciais."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-4, Phase-5, Phase-6, Phase-7"
+      phase_name: "Fundamentos, histórias e validação transversal"
+      items:
+        - item_id: "2.2"
+          description: "Centralizar conteúdo aprovado e utilitários de contato."
+        - item_id: "3.1"
+          description: "Construir navegação e hero."
+        - item_id: "4.1"
+          description: "Apresentar proposta de valor, pilares e tipos de serviço."
+        - item_id: "4.2"
+          description: "Exibir os três exemplos de portfólio."
+        - item_id: "5.1"
+          description: "Explicar as etapas e FAQ."
+        - item_id: "6.1"
+          description: "Implementar CTA final e rodapé."
+        - item_id: "7.1"
+          description: "Completar validação transversal."
+  - req_id: "REQ-018"
+    req_description: "Respeitar limites do MVP: sem CMS, DB, blog, login, pagamento ou backend próprio."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-1, Phase-2, Phase-6"
+      phase_name: "Setup, fundamentos e US4"
+      items:
+        - item_id: "1.1"
+          description: "Inicializar a aplicação Next.js com TypeScript."
+        - item_id: "2.1"
+          description: "Definir estrutura de página e fundamentos."
+        - item_id: "6.2"
+          description: "Usar formulário externo sem backend próprio."
+  - req_id: "REQ-019"
+    req_description: "Aplicar modo claro, tipografia, cores, formas e layout do design system."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-4, Phase-5, Phase-6, Phase-7"
+      phase_name: "Fundamentos, histórias e validação transversal"
+      items:
+        - item_id: "2.1"
+          description: "Definir estrutura, tokens e acessibilidade base."
+        - item_id: "3.1"
+          description: "Construir navegação e hero."
+        - item_id: "4.1"
+          description: "Apresentar proposta de valor."
+        - item_id: "4.2"
+          description: "Exibir portfólio."
+        - item_id: "5.1"
+          description: "Explicar processo e FAQ."
+        - item_id: "6.1"
+          description: "Implementar fechamento."
+        - item_id: "7.1"
+          description: "Revisar responsividade e fidelidade visual."
+  - req_id: "REQ-020"
+    req_description: "Controles responsivos, acessíveis por teclado e com estados perceptíveis."
+    priority: "P1"
+    plan_mapping:
+      phase: "Phase-2, Phase-3, Phase-5, Phase-6, Phase-7"
+      phase_name: "Fundamentos, US1, US3, US4 e validação transversal"
+      items:
+        - item_id: "2.1"
+          description: "Definir estrutura e acessibilidade base."
+        - item_id: "3.1"
+          description: "Construir navegação e hero."
+        - item_id: "5.1"
+          description: "FAQ acessível."
+        - item_id: "6.2"
+          description: "Formulário acessível com estados claros."
+        - item_id: "7.1"
+          description: "Revisar navegação por teclado e estados."
+
+missing_requirements: []
+orphan_plan_items: []
+validation:
+  passed: true
+  errors: []
+  warnings:
+    - "Os IDs REQ-001..REQ-020 foram derivados para rastreabilidade porque o PRD não os fornece."
+    - "Número WhatsApp, fornecedor/destino do formulário e conteúdos comerciais pendentes continuam como bloqueadores de publicação."

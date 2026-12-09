@@ -1,0 +1,108 @@
+batch_id: "B01"
+completed_tasks:
+  - "T001"
+  - "T002"
+  - "T003"
+  - "T004"
+  - "T005"
+  - "T006"
+  - "T007"
+  - "T008"
+  - "T009"
+  - "T010"
+  - "T011"
+  - "T012"
+  - "T013"
+  - "T014"
+  - "T015"
+  - "T016"
+  - "T017"
+  - "T018"
+  - "T019"
+  - "T020"
+  - "T021"
+  - "T022"
+  - "T023"
+  - "T024"
+  - "T025"
+blocked_tasks: []
+files_changed:
+  T001:
+    - file: "package.json"
+      change_type: "modified"
+      description: "Scripts lint/test/build"
+  T002:
+    - file: "src/app/layout.tsx"
+      change_type: "modified"
+      description: "Metadados e GTM condicional"
+    - file: "src/app/globals.css"
+      change_type: "modified"
+      description: "Tokens e estilos globais"
+  T003:
+    - file: "src/lib/content.ts"
+      change_type: "created"
+      description: "Conteúdo estático"
+  T004:
+    - file: "src/lib/contact.ts"
+      change_type: "created"
+      description: "Utilitário seguro de WhatsApp"
+  T020:
+    - file: "src/app/page.tsx"
+      change_type: "modified"
+      description: "Montagem das seis seções"
+upstream_artifacts_consumed:
+  T001:
+    - artifact: "plan/diego-web-designer/plan.md"
+      used_for: "Stack, scripts e estrutura"
+  T003:
+    - artifact: "docs/prd/diego-web-designer.md"
+      used_for: "Conteúdo e regras comerciais"
+evidence_mapping:
+  T020:
+    - upstream: "plan/diego-web-designer/plan.md#Fase 7"
+      output: "src/app/page.tsx"
+      evidence: "Build Next.js estático aprovado"
+traceability:
+  - requirement: "REQ-001"
+    plan_item: "3.1"
+    task: "T005"
+    files: ["src/components/site-header.tsx", "src/components/hero-section.tsx"]
+    status: "completed"
+  - requirement: "REQ-012"
+    plan_item: "6.2"
+    task: "T018"
+    files: ["src/components/contact-form.tsx"]
+    status: "completed"
+  - requirement: "REQ-013"
+    plan_item: "7.1"
+    task: "T021"
+    files: ["src/app/layout.tsx"]
+    status: "completed"
+protocol_violation: false
+errors: []
+warnings:
+  - severity: "MEDIUM"
+    message: "Pendências externas de publicação: formulário, LinkedIn, localização e GTM."
+  - severity: "LOW"
+    message: "WhatsApp, Instagram e Dribbble foram configurados."
+  - severity: "MEDIUM"
+    message: "Projetos permanecem conceituais; imagens e URLs não foram adicionadas sem aprovação."
+test_results:
+  T001:
+    command: "npm test"
+    passed: 1
+    failed: 0
+    skipped: 0
+    failures: []
+  T025:
+    command: "npm run lint"
+    passed: 1
+    failed: 0
+    skipped: 0
+    failures: []
+  T025-build:
+    command: "npm run build"
+    passed: 1
+    failed: 0
+    skipped: 0
+    failures: []

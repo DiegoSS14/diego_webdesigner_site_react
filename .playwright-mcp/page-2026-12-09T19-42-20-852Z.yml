@@ -1,0 +1,169 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Navegação principal" [ref=e3]:
+      - link "Diego — início" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e5]: Diego
+        - generic [ref=e6]: Web Designer
+      - generic [ref=e7]:
+        - link "Projetos" [ref=e8] [cursor=pointer]:
+          - /url: "#projetos"
+        - link "Como funciona" [ref=e9] [cursor=pointer]:
+          - /url: "#processo"
+      - generic "CTA WhatsApp aguardando configuração" [ref=e10]: Orçamento
+  - main [ref=e11]:
+    - region "Sites e Landing Pages que transformam cliques em clientes." [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - heading [level=1] [ref=e15]:
+            - text: Sites e Landing Pages que
+            - emphasis [ref=e16]: transformam cliques em clientes.
+          - paragraph [ref=e17]: Desenvolvo páginas rápidas, modernas e pensadas para o celular, preparadas para receber tráfego do Google e Instagram e facilitar contatos diretos no WhatsApp.
+          - generic [ref=e18]:
+            - generic "WhatsApp aguardando configuração antes da publicação" [ref=e19]: Solicitar orçamento no WhatsApp
+            - link "Ver projetos" [ref=e20] [cursor=pointer]:
+              - /url: "#projetos"
+        - generic [ref=e27]:
+          - generic [ref=e28]: Presença digital
+          - generic [ref=e29]:
+            - text: Sua empresa,
+            - emphasis [ref=e31]: com presença.
+          - generic [ref=e32]: Converse conosco
+    - region "Estrutura pensada para gerar resultados" [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - paragraph [ref=e36]: O que ofereço
+          - heading [level=2] [ref=e37]:
+            - text: Estrutura pensada para
+            - emphasis [ref=e38]: gerar resultados
+        - generic [ref=e39]:
+          - article [ref=e40]:
+            - generic [ref=e41]: "01"
+            - heading "Foco em conversão" [level=3] [ref=e42]
+            - paragraph [ref=e43]: Textos persuasivos e caminhos claros ajudam a conduzir a visita até o pedido de orçamento.
+          - article [ref=e44]:
+            - generic [ref=e45]: "02"
+            - heading "Experiência mobile" [level=3] [ref=e46]
+            - paragraph [ref=e47]: Estrutura pensada para leitura, navegação e contato confortáveis em celulares.
+          - article [ref=e48]:
+            - generic [ref=e49]: "03"
+            - heading "Preparação para busca" [level=3] [ref=e50]
+            - paragraph [ref=e51]: Estrutura organizada e carregamento atento deixam a página pronta para receber visibilidade orgânica.
+        - generic [ref=e52]:
+          - article [ref=e53]:
+            - heading "Landing Page" [level=3] [ref=e54]
+            - paragraph [ref=e55]: Uma página direta para campanhas e ações de captação, organizada para levar a pessoa à próxima conversa.
+          - article [ref=e56]:
+            - heading "Site Institucional" [level=3] [ref=e57]
+            - paragraph [ref=e58]: Uma presença completa para apresentar o negócio, explicar os serviços e facilitar o contato.
+    - region "Projetos em destaque" [ref=e59]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - paragraph [ref=e63]: Projetos conceituais
+            - heading [level=2] [ref=e64]:
+              - text: Projetos em
+              - emphasis [ref=e65]: destaque
+          - paragraph [ref=e66]: Exemplos editáveis de páginas criadas com foco em autoridade, clareza e captação de clientes.
+        - generic [ref=e67]:
+          - article [ref=e68]:
+            - generic [ref=e70]: Lumina
+            - generic [ref=e76]:
+              - generic [ref=e77]:
+                - generic [ref=e78]: Saúde & Estética
+                - generic [ref=e79]: Demonstrativo
+              - heading "Clínica Odontológica Lumina" [level=3] [ref=e80]
+              - paragraph [ref=e81]: Landing page para apresentar implantes e lentes de contato dental e facilitar o agendamento pelo WhatsApp.
+              - generic [ref=e82]: Landing Page
+          - article [ref=e83]:
+            - generic [ref=e85]: A&V
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - generic [ref=e93]: Jurídico / Corporativo
+                - generic [ref=e94]: Demonstrativo
+              - heading "Almeida & Vasconcelos Advocacia" [level=3] [ref=e95]
+              - paragraph [ref=e96]: Site institucional focado em transmitir autoridade, explicar áreas de atuação e facilitar consultas empresariais.
+              - generic [ref=e97]: Site Institucional
+          - article [ref=e98]:
+            - generic [ref=e100]: FORMA
+            - generic [ref=e106]:
+              - generic [ref=e107]:
+                - generic [ref=e108]: Arquitetura / Autônomos
+                - generic [ref=e109]: Demonstrativo
+              - heading "Studio Forma — Arquitetura & Interiores" [level=3] [ref=e110]
+              - paragraph [ref=e111]: Portfólio visual para apresentar projetos residenciais e facilitar uma conversa sobre trabalhos similares.
+              - generic [ref=e112]: Site Institucional
+        - generic "CTA aguardando configuração do WhatsApp" [ref=e113]: Quero um projeto semelhante
+    - region "Do zero ao ar em 3 passos simples" [ref=e114]:
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - paragraph [ref=e117]: Como funciona
+          - heading [level=2] [ref=e118]:
+            - text: Do zero ao ar em
+            - emphasis [ref=e119]: 3 passos simples
+        - generic [ref=e120]:
+          - article [ref=e121]:
+            - text: "01"
+            - heading "Alinhamento rápido" [level=3] [ref=e122]
+            - paragraph [ref=e123]: Conversamos pelo WhatsApp para entender seu negócio, seu público e o objetivo da página.
+          - article [ref=e124]:
+            - text: "02"
+            - heading "Design & estrutura" [level=3] [ref=e125]
+            - paragraph [ref=e126]: Eu organizo o layout e os textos para sua aprovação antes de avançar.
+          - article [ref=e127]:
+            - text: "03"
+            - heading "Publicação" [level=3] [ref=e128]
+            - paragraph [ref=e129]: Com tudo aprovado e as condições acordadas, preparo a página para publicação.
+        - generic [ref=e130]:
+          - heading "Perguntas frequentes" [level=3] [ref=e131]
+          - generic [ref=e132]:
+            - group [ref=e133]:
+              - generic "Em quanto tempo meu site fica pronto? +" [ref=e134] [cursor=pointer]
+            - group [ref=e135]:
+              - generic "O investimento é fechado? +" [ref=e136] [cursor=pointer]
+            - group [ref=e137]:
+              - generic "O projeto inclui domínio e hospedagem? +" [ref=e138] [cursor=pointer]
+            - group [ref=e139]:
+              - generic "Quem cuida das alterações depois da publicação? +" [ref=e140] [cursor=pointer]
+    - region "Pronto para profissionalizar sua presença online?" [ref=e141]:
+      - generic [ref=e142]:
+        - generic [ref=e143]:
+          - paragraph [ref=e144]: Vamos conversar
+          - heading [level=2] [ref=e145]:
+            - text: Pronto para
+            - emphasis [ref=e146]: profissionalizar
+            - text: sua presença online?
+          - paragraph [ref=e147]: Pare de depender apenas das redes sociais. Me conte sobre o seu projeto e vamos definir o melhor caminho.
+          - generic "WhatsApp aguardando configuração" [ref=e148]
+        - generic [ref=e149]:
+          - heading "Deixe uma mensagem" [level=3] [ref=e150]
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - generic [ref=e153]: Nome
+              - textbox "Nome" [ref=e154]
+            - generic [ref=e155]:
+              - generic [ref=e156]: WhatsApp ou e-mail
+              - textbox "WhatsApp ou e-mail" [ref=e157]
+            - generic [ref=e158]:
+              - generic [ref=e159]: Tipo de projeto
+              - combobox "Tipo de projeto" [ref=e160]:
+                - option "Selecione uma opção" [disabled] [selected]
+                - option "Landing Page"
+                - option "Site Institucional"
+            - generic [ref=e161]:
+              - generic [ref=e162]: Contexto opcional
+              - textbox "Contexto opcional" [ref=e163]
+            - paragraph [ref=e164]: Seus dados serão usados apenas para responder sobre este projeto.
+            - button "Enviar mensagem" [disabled] [ref=e165]
+            - alert [ref=e166]:
+              - paragraph [ref=e167]: O formulário ainda não está configurado. Use o WhatsApp para iniciar a conversa.
+  - contentinfo [ref=e168]:
+    - generic [ref=e169]:
+      - paragraph [ref=e170]:
+        - text: Diego
+        - emphasis [ref=e171]: "| Web Designer"
+      - generic "Links adicionais"
+      - paragraph [ref=e172]: © 2026
+  - generic [ref=e175]:
+    - generic [ref=e176]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=e179]

@@ -1,26 +1,65 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-background: #f7f3f2;
+  --color-foreground: #1c1b1c;
+  --color-ink: #1b1b1e;
+  --color-surface: #ffffff;
+  --color-surface-soft: #fdf8f8;
+  --color-outline: #c8c5cb;
+  --color-muted: #47464b;
+  --color-dark: #141313;
+  --color-error: #93000a;
+  --font-sans: "Plus Jakarta Sans", "Avenir Next", "Segoe UI", sans-serif;
+  --font-editorial: "Playfair Display", Georgia, serif;
+  --font-mono: "Sometype Mono", "SFMono-Regular", Consolas, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-padding-top: 96px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:focus-visible {
+  outline: 3px solid #77767b;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #1b1b1e;
+  color: #fff;
+}
+
+summary[data-faq-summary]::-webkit-details-marker {
+  display: none;
+}
+
+summary[data-faq-summary]::after {
+  content: "+";
+  margin-left: 16px;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+details[open] > summary[data-faq-summary]::after {
+  content: "−";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

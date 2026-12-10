@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit",
-    "test": "node -e \"console.log('No automated test suite configured yet')\""
+    "test": "node -e \"console.log('No automated test suite configured yet')\"",
+    "prepare": "husky"
   },
   "dependencies": {
     "next": "16.5.1",
@@ -15,10 +16,15 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

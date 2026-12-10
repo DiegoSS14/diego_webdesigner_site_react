@@ -42,6 +42,13 @@
       "source": "anthropics/claude-plugins-official",
       "sourceType": "github"
     },
+    "setup-pre-commit": {
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "computedHash": "98523a8db5977c41a095834df8697123bb845ff6ddbb9500733b161f11441a37",
+      "skillPath": "skills/misc/setup-pre-commit/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
     "shadcn": {
       "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
